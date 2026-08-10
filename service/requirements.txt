@@ -1,7 +1,7 @@
 fastapi>=0.139.0
 uvicorn[standard]>=0.51.0
 pydantic>=2.13.4
-pydantic-settings>=2.14.2
+pydantic-settings>=2.15.0
 langchain>=0.3.30
 langchain-anthropic>=0.3.22
 langchain-core>=0.3.86
